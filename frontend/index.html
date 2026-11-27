@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF Figure Tag to Excel</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Upload your ZIP file</h1>
+    <p class="subtitle">Choose one ZIP containing your PDFs.</p>
+
+    <input id="zipInput" type="file" accept=".zip,application/zip" hidden>
+    <div id="dropZone" class="drop-zone" role="button" tabindex="0" aria-label="Choose or drop a ZIP file">
+      <div class="upload-icon" aria-hidden="true">↑</div>
+      <button id="chooseButton" class="choose-button" type="button">Choose ZIP file</button>
+      <div id="fileName" class="file-name">or drag and drop your ZIP here</div>
+      <div id="fileSize" class="file-size">ZIP file only</div>
+    </div>
+
+    <button id="processButton" class="process-button" type="button" disabled>Process ZIP</button>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <a id="downloadButton" class="download-button" hidden>Download Excel ZIP</a>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

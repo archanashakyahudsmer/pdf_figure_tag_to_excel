@@ -1,0 +1,66 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #173b69;
+  background: #f3f6fc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.card {
+  width: min(100%, 440px);
+  background: #fff;
+  border: 1px solid #d9e3f4;
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 0 10px 30px rgba(36, 72, 125, .07);
+}
+h1 { margin: 0 0 8px; font-size: 23px; color: #123b70; }
+.subtitle { margin: 0 0 22px; color: #7188a8; line-height: 1.45; }
+.drop-zone {
+  min-height: 184px;
+  border: 2px dashed #a9c1f3;
+  border-radius: 12px;
+  background: #fbfcff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease;
+}
+.drop-zone.dragover { background: #f0f5ff; border-color: #548ee8; }
+.upload-icon {
+  width: 48px; height: 48px; border-radius: 10px;
+  display: grid; place-items: center;
+  color: white; background: #62a3f0; font-size: 34px; font-weight: bold;
+}
+.choose-button {
+  border: 1px solid #cbdaf3; border-radius: 8px; background: white;
+  color: #2a5f9e; font-size: 16px; font-weight: 700;
+  padding: 10px 22px; cursor: pointer;
+}
+.file-name { font-size: 14px; font-weight: 700; color: #173b69; overflow-wrap: anywhere; }
+.file-size { font-size: 13px; color: #7b91b1; }
+.process-button {
+  margin-top: 18px; width: 100%; border: 0; border-radius: 8px;
+  background: #9db3ed; color: white; font-size: 16px; font-weight: 700;
+  padding: 14px; cursor: pointer;
+}
+.process-button:disabled { opacity: .55; cursor: not-allowed; }
+.status { min-height: 20px; margin-top: 14px; color: #526b8d; font-size: 14px; line-height: 1.45; }
+.status.error { color: #c73535; }
+.status.success { color: #16804b; }
+.download-button {
+  display: block; margin-top: 8px; border-radius: 8px; padding: 12px;
+  text-align: center; text-decoration: none; font-weight: 700;
+  background: #e9f6ee; color: #147343; border: 1px solid #c6e8d2;
+}
+[hidden] { display: none !important; }
